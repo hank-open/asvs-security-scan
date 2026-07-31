@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "OWASP ASVS 5.0.0 security scan skill for Claude Code",
   "bin": {
-    "asvs-security-scan": "./bin/cli.js"
+    "asvs-security-scan": "bin/cli.js"
   },
   "scripts": {
     "postinstall": "node ./bin/cli.js --silent"
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/hank-open/asvs-security-scan.git"
+    "url": "git+https://github.com/hank-open/asvs-security-scan.git"
   },
   "homepage": "https://github.com/hank-open/asvs-security-scan#readme",
   "bugs": {
