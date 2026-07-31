@@ -1,0 +1,28 @@
+{
+  "name": "asvs-security-scan",
+  "version": "1.0.0",
+  "description": "OWASP ASVS 5.0.0 security scan skill for Claude Code",
+  "bin": {
+    "asvs-security-scan": "./bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "node ./bin/cli.js --silent"
+  },
+  "files": [
+    "bin/",
+    "asvs-security-scan/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "owasp",
+    "asvs",
+    "security",
+    "security-scan"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
