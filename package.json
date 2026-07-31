@@ -24,5 +24,13 @@
   "license": "MIT",
   "engines": {
     "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hank-open/asvs-security-scan.git"
+  },
+  "homepage": "https://github.com/hank-open/asvs-security-scan#readme",
+  "bugs": {
+    "url": "https://github.com/hank-open/asvs-security-scan/issues"
   }
 }
